@@ -31,8 +31,8 @@ const IS_PERSISTENT = DATA_DIR === '/data';
    CORS — explicit allowlist + guaranteed OPTIONS handler.
    ═══════════════════════════════════════════════════════════════ */
 const ALLOWED_ORIGINS = [
-  'https://mtn-momo-receipt-production.up.railway.app',
-  'https://mtn-momo-receipt.up.railway.app',
+  'https://momo-banking-receipt-production-9810d2bf.up.railway.app',
+  'https://momo-banking-receipt.up.railway.app',
   'http://localhost:3000',
   'http://localhost:5173',
   'http://localhost:5000'
